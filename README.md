@@ -7,7 +7,6 @@ Este repositorio contiene el código y los resultados del análisis de asistenci
 *   `base.xlsx`: Base de datos original con la información de los participantes y su asistencia.
 *   `Prueba.R`: Script de R que realiza todo el procesamiento y análisis.
 *   `peor_desempeno.xlsx`: Archivo de resultados con la lista de los participantes que tuvieron el menor número de asistencias.
-*   `README.md`: Este archivo, con la documentación del proyecto.
 
 ## Proceso de Análisis (Resumen del Script)
 
